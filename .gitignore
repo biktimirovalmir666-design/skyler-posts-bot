@@ -1,0 +1,8 @@
+# В GitHub попадают только эти файлы. Всё остальное (config.env с ключами и т.д.) — нет.
+*
+!.gitignore
+!README.md
+!bot.py
+!skyler.py
+!requirements.txt
+!routine.enc
